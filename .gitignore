@@ -1,0 +1,29 @@
+# Secrets & Google Service Account Credentials
+credentials.json
+*.json.key
+.env
+
+# Maven / Java build artifacts
+target/
+backend-java/target/
+backend-java/dependency-reduced-pom.xml
+*.class
+*.jar
+*.war
+*.log
+
+# IDE & Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# PlatformIO / Arduino build outputs
+.pio/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
